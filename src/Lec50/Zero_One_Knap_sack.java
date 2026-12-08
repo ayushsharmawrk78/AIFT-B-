@@ -24,9 +24,6 @@ System.out.println(knap(weights, cost, 0, cap,dp));
 		}
 		
 		
-		if(cap<0) {
-			return 0;
-		}
 		
 		
 		int inc =  0;
